@@ -24,7 +24,7 @@ I'm a **Data Science student at San Jose State University** building practical A
 ### ML Researcher · SJSU Interconnect Lab
 *May 2025 - January 2026 · San Jose, CA*
 
-Trained **LSTM models on GNPY-simulated optical-network data** for hard-failure detection and single-link failure localization. Investigated reinforcement learning and LSTM approaches for soft-failure detection.
+Trained **LSTM models on GNPY-simulated optical-network data** for hard-failure detection and contributed to single-link failure detection and localization. Investigated reinforcement learning and LSTM approaches for soft-failure detection.
 
 ### Data Science Intern · EDUrain
 *April 2024 - December 2024 · Remote*
